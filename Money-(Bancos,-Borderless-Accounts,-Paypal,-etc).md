@@ -1,5 +1,3 @@
-# Money
-
 Esta página deve conter informações sobre contas bancárias no exterior, dicas para transferência de dinheiro brazil->exterior e vice-versa.
 
 ## Borderless Accounts / Transferência de dinheiro / Currency transfer
